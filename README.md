@@ -1,5 +1,3 @@
-<img src="./ascii.svg" alt="Aditya Shelke ASCII portrait" align="right" width="300">
-
 <h3>About Me</h3>
 
 I'm a Cloud & DevOps engineer who learns by building. I work on CI/CD pipelines, infrastructure automation and cloud platforms, and I like turning real operational problems into automated, repeatable, secure systems using modern cloud tooling.
@@ -15,4 +13,4 @@ I'm a Cloud & DevOps engineer who learns by building. I work on CI/CD pipelines,
 
 ---
 
-<p align="center">Open to opportunities and collaboration. Reach me on <a href="https://linkedin.com/in/shelkeaditya">LinkedIn</a> or at <a href="mailto:work.shelkeaditya@gmail.com">work.shelkeaditya@gmail.com</a>.</p>
+<p align="center">Open to opportunities and collaboration. Reach me on <a href="https://linkedin.com/in/shelkeaditya">LinkedIn</a> or at <a href="mailto:work.shelkeaditya@gmail.com">shelkeaditya69@gmail.com</a>.</p>
