@@ -8,7 +8,9 @@ I'm a Cloud & DevOps engineer who learns by building. I work on CI/CD pipelines,
 - **Infrastructure as Code:** provisioning with Terraform and policy checks with Checkov.
 - **Containers and orchestration:** Docker and Kubernetes.
 - **Security and networking:** secrets with Vault, Cloudflare WAF, Nginx and Apache, traffic analysis with Nmap and Wireshark.
+
 <br clear="right">
+
 ---
 
 <p align="center">Open to opportunities and collaboration. Reach me on <a href="https://linkedin.com/in/shelkeaditya">LinkedIn</a> or at <a href="mailto:work.shelkeaditya@gmail.com">shelkeaditya69@gmail.com</a>.</p>
